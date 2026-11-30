@@ -172,10 +172,10 @@
   },
   {
     "date": "2026-11-30",
-    "session_count": 2,
+    "session_count": 3,
     "banho_count": 0,
     "descarga_count": 0,
-    "total_liters": 13,
+    "total_liters": 23,
     "avg_liters_per_banho": 0.0,
     "avg_liters_per_descarga": 0.0
   }

@@ -181,10 +181,10 @@
   },
   {
     "date": "2026-12-01",
-    "session_count": 1,
+    "session_count": 2,
     "banho_count": 0,
     "descarga_count": 0,
-    "total_liters": 10,
+    "total_liters": 14,
     "avg_liters_per_banho": 0.0,
     "avg_liters_per_descarga": 0.0
   }

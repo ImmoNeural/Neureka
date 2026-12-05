@@ -208,10 +208,10 @@
   },
   {
     "date": "2026-12-05",
-    "session_count": 3,
+    "session_count": 4,
     "banho_count": 2,
     "descarga_count": 0,
-    "total_liters": 51,
+    "total_liters": 61,
     "avg_liters_per_banho": 25.0,
     "avg_liters_per_descarga": 0.0
   }

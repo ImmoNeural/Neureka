@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T10:59:06.346812+01:00",
+  "gerado_em": "2026-12-06T10:59:02.002108+01:00",
   "criterio": {
     "salto_suspeito_litros": 20.0,
     "confirmar_salto_em": 3,
@@ -10,7 +10,7 @@
   "medidores": [
     {
       "room_key": "banheiro_quente",
-      "aceitas": 5131,
+      "aceitas": 5217,
       "descartes": [
         {
           "timestamp": "2026-08-30 22:25:10",
@@ -269,7 +269,7 @@
     },
     {
       "room_key": "banheiro_fria",
-      "aceitas": 5780,
+      "aceitas": 5854,
       "descartes": [
         {
           "timestamp": "2026-09-13 16:37:03",

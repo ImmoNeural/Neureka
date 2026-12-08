@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:25:25.053679+01:00",
+  "generated_at": "2026-12-08T15:45:35.382256+01:00",
   "rooms": [
     {
       "room_key": "banheiro_quente",
@@ -8,7 +8,7 @@
       "has_data": true,
       "last_reading": 140.985,
       "last_reading_at": "2026-12-08 15:18:39",
-      "last_sync": "2026-12-08T15:25:25.053679+01:00",
+      "last_sync": "2026-12-08T15:45:35.382256+01:00",
       "available_months": [
         "2026-08",
         "2026-09",
@@ -25,7 +25,7 @@
       "has_data": true,
       "last_reading": 200.015,
       "last_reading_at": "2026-12-08 15:20:48",
-      "last_sync": "2026-12-08T15:25:25.053679+01:00",
+      "last_sync": "2026-12-08T15:45:35.382256+01:00",
       "available_months": [
         "2026-09",
         "2026-10",
@@ -41,7 +41,7 @@
       "has_data": true,
       "last_reading": 25.095,
       "last_reading_at": "2026-09-16 16:13:04",
-      "last_sync": "2026-12-08T15:25:25.053679+01:00",
+      "last_sync": "2026-12-08T15:45:35.382256+01:00",
       "available_months": [
         "2026-09",
         "analysis"
@@ -54,7 +54,7 @@
       "has_data": false,
       "last_reading": null,
       "last_reading_at": null,
-      "last_sync": "2026-12-08T15:25:25.053679+01:00",
+      "last_sync": "2026-12-08T15:45:35.382256+01:00",
       "available_months": []
     },
     {
@@ -64,7 +64,7 @@
       "has_data": false,
       "last_reading": null,
       "last_reading_at": null,
-      "last_sync": "2026-12-08T15:25:25.053679+01:00",
+      "last_sync": "2026-12-08T15:45:35.382256+01:00",
       "available_months": []
     }
   ]

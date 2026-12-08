@@ -1,11 +1,11 @@
 {
   "span": {
     "from": "2026-09-13 00:37:04",
-    "to": "2026-12-08 02:25:08",
-    "hours": 2065.8
+    "to": "2026-12-08 02:47:11",
+    "hours": 2066.2
   },
   "coverage": {
-    "observed_minutes": 116737,
+    "observed_minutes": 116759,
     "gap_minutes": 7211,
     "absence_minutes": 2280,
     "outage_minutes": 4931,
@@ -620,7 +620,7 @@
     {
       "hour": 2,
       "liters": 12,
-      "observed_minutes": 4822,
+      "observed_minutes": 4844,
       "liters_per_observed_hour": 0.14
     },
     {

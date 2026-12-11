@@ -1,16 +1,16 @@
 {
-  "gerado_em": "2026-12-10T10:59:02.167545+01:00",
+  "gerado_em": "2026-12-11T10:59:05.369606+01:00",
   "criterio": {
     "salto_suspeito_litros": 20.0,
     "confirmar_salto_em": 3,
     "subida_para_conferir_litros": 150.0
   },
-  "total_descartes": 131,
+  "total_descartes": 132,
   "total_conferir": 1,
   "medidores": [
     {
       "room_key": "banheiro_quente",
-      "aceitas": 5420,
+      "aceitas": 5460,
       "descartes": [
         {
           "timestamp": "2026-08-30 22:25:10",
@@ -269,7 +269,7 @@
     },
     {
       "room_key": "banheiro_fria",
-      "aceitas": 6065,
+      "aceitas": 6111,
       "descartes": [
         {
           "timestamp": "2026-09-13 16:37:03",
@@ -684,6 +684,12 @@
           "leitura": 196.465,
           "motivo": "pico contradito",
           "detalhe": "subiu 70 L sobre 196.395, mas as leituras seguintes voltaram para 196.405 - o relogio nao anda para tras"
+        },
+        {
+          "timestamp": "2026-12-10 16:06:24",
+          "leitura": 200.385,
+          "motivo": "pico contradito",
+          "detalhe": "subiu 100 L sobre 200.285, mas as leituras seguintes voltaram para 200.315 - o relogio nao anda para tras"
         }
       ],
       "conferir": [

@@ -1,31 +1,24 @@
 {
-  "generated_at": "2026-12-12T09:57:27.066513+01:00",
+  "generated_at": "2026-12-12T10:38:00.560120+01:00",
   "rooms": [
     {
       "room_key": "banheiro_quente",
       "label": "Banheiro - Quente",
       "temperature": "quente",
-      "has_data": true,
-      "last_reading": 141.285,
-      "last_reading_at": "2026-12-12 09:37:48",
-      "last_sync": "2026-12-12T09:57:27.066513+01:00",
-      "available_months": [
-        "2026-08",
-        "2026-09",
-        "2026-10",
-        "2026-11",
-        "2026-12",
-        "analysis"
-      ]
+      "has_data": false,
+      "last_reading": null,
+      "last_reading_at": null,
+      "last_sync": "2026-12-12T10:38:00.560120+01:00",
+      "available_months": []
     },
     {
       "room_key": "banheiro_fria",
       "label": "Banheiro - Fria",
       "temperature": "fria",
       "has_data": true,
-      "last_reading": 200.545,
-      "last_reading_at": "2026-12-12 09:46:39",
-      "last_sync": "2026-12-12T09:57:27.066513+01:00",
+      "last_reading": 200.575,
+      "last_reading_at": "2026-12-12 10:30:44",
+      "last_sync": "2026-12-12T10:38:00.560120+01:00",
       "available_months": [
         "2026-09",
         "2026-10",
@@ -41,7 +34,7 @@
       "has_data": true,
       "last_reading": 25.095,
       "last_reading_at": "2026-09-16 16:13:04",
-      "last_sync": "2026-12-12T09:57:27.066513+01:00",
+      "last_sync": "2026-12-12T10:38:00.560120+01:00",
       "available_months": [
         "2026-09",
         "analysis"
@@ -54,7 +47,7 @@
       "has_data": false,
       "last_reading": null,
       "last_reading_at": null,
-      "last_sync": "2026-12-12T09:57:27.066513+01:00",
+      "last_sync": "2026-12-12T10:38:00.560120+01:00",
       "available_months": []
     },
     {
@@ -64,7 +57,7 @@
       "has_data": false,
       "last_reading": null,
       "last_reading_at": null,
-      "last_sync": "2026-12-12T09:57:27.066513+01:00",
+      "last_sync": "2026-12-12T10:38:00.560120+01:00",
       "available_months": []
     }
   ]

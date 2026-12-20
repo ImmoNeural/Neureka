@@ -56,7 +56,10 @@ DATA_ROOT = PUBLIC_ROOT / "data"
 LOG_PATH = SITE_ROOT / "sync_log.txt"
 
 # Root of the existing (live, do-not-touch) camera pipeline.
-CAMERA_ROOT = Path(r"C:\Users\Thiago\Documents\Claude Local\Ch.Hiller\Camera")
+# PC novo (dez/2026): o Camera fica ao lado deste repositorio, dentro do TrustedFolder:
+#   TrustedFolder\Neureka-site  (este script)
+#   TrustedFolder\Ch.Hiller\Camera  (planilhas do Leitura.py)
+CAMERA_ROOT = SITE_ROOT.parent / "Ch.Hiller" / "Camera"
 
 EXCEL_FILENAME = "leituras_hidrometro.xlsx"
 

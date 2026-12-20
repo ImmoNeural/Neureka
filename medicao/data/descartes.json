@@ -1,16 +1,16 @@
 {
-  "gerado_em": "2026-12-13T10:59:13.804705+01:00",
+  "gerado_em": "2026-11-09T10:59:02.111307+01:00",
   "criterio": {
     "salto_suspeito_litros": 20.0,
     "confirmar_salto_em": 3,
     "subida_para_conferir_litros": 150.0
   },
-  "total_descartes": 132,
+  "total_descartes": 126,
   "total_conferir": 1,
   "medidores": [
     {
       "room_key": "banheiro_quente",
-      "aceitas": 5594,
+      "aceitas": 3346,
       "descartes": [
         {
           "timestamp": "2026-08-30 22:25:10",
@@ -251,25 +251,13 @@
           "leitura": 138.365,
           "motivo": "pico contradito",
           "detalhe": "subiu 66 L sobre 138.299, mas as leituras seguintes voltaram para 138.321 - o relogio nao anda para tras"
-        },
-        {
-          "timestamp": "2026-11-28 21:09:12",
-          "leitura": 140.435,
-          "motivo": "pico contradito",
-          "detalhe": "subiu 30 L sobre 140.405, mas as leituras seguintes voltaram para 140.405 - o relogio nao anda para tras"
-        },
-        {
-          "timestamp": "2026-11-28 21:30:30",
-          "leitura": 140.435,
-          "motivo": "pico contradito",
-          "detalhe": "subiu 30 L sobre 140.405, mas as leituras seguintes voltaram para 140.405 - o relogio nao anda para tras"
         }
       ],
       "conferir": []
     },
     {
       "room_key": "banheiro_fria",
-      "aceitas": 6244,
+      "aceitas": 3932,
       "descartes": [
         {
           "timestamp": "2026-09-13 16:37:03",
@@ -666,30 +654,6 @@
           "leitura": 195.195,
           "motivo": "pico contradito",
           "detalhe": "subiu 60 L sobre 195.135, mas as leituras seguintes voltaram para 195.162 - o relogio nao anda para tras"
-        },
-        {
-          "timestamp": "2026-11-13 17:29:58",
-          "leitura": 196.465,
-          "motivo": "pico contradito",
-          "detalhe": "subiu 70 L sobre 196.395, mas as leituras seguintes voltaram para 196.405 - o relogio nao anda para tras"
-        },
-        {
-          "timestamp": "2026-11-13 17:51:52",
-          "leitura": 196.465,
-          "motivo": "pico contradito",
-          "detalhe": "subiu 70 L sobre 196.395, mas as leituras seguintes voltaram para 196.405 - o relogio nao anda para tras"
-        },
-        {
-          "timestamp": "2026-11-13 18:13:53",
-          "leitura": 196.465,
-          "motivo": "pico contradito",
-          "detalhe": "subiu 70 L sobre 196.395, mas as leituras seguintes voltaram para 196.405 - o relogio nao anda para tras"
-        },
-        {
-          "timestamp": "2026-12-10 16:06:24",
-          "leitura": 200.385,
-          "motivo": "pico contradito",
-          "detalhe": "subiu 100 L sobre 200.285, mas as leituras seguintes voltaram para 200.315 - o relogio nao anda para tras"
         }
       ],
       "conferir": [

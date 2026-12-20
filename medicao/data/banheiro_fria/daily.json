@@ -631,11 +631,11 @@
   },
   {
     "date": "2026-12-20",
-    "session_count": 2,
+    "session_count": 3,
     "banho_count": 0,
-    "descarga_count": 0,
-    "total_liters": 50,
+    "descarga_count": 1,
+    "total_liters": 60,
     "avg_liters_per_banho": 0.0,
-    "avg_liters_per_descarga": 0.0
+    "avg_liters_per_descarga": 10.0
   }
 ]

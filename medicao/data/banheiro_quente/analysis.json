@@ -1,23 +1,23 @@
 {
   "span": {
     "from": "2026-08-30 22:10:26",
-    "to": "2026-12-21 22:53:27",
-    "hours": 2712.7
+    "to": "2026-12-22 00:21:44",
+    "hours": 2714.2
   },
   "coverage": {
-    "observed_minutes": 118247,
+    "observed_minutes": 118335,
     "gap_minutes": 44516,
     "absence_minutes": 22680,
     "outage_minutes": 21836,
-    "observed_pct": 72.6,
+    "observed_pct": 72.7,
     "observed_pct_excl_absence": 84.4,
     "gap_count": 101,
     "absence_count": 2,
     "outage_count": 99
   },
   "volume": {
-    "total_liters": 7532,
-    "observed_liters": 5829,
+    "total_liters": 7562,
+    "observed_liters": 5859,
     "gap_liters": 1703,
     "absence_liters": 705,
     "outage_liters": 998
@@ -761,16 +761,22 @@
     },
     {
       "date": "2026-12-21",
-      "liters": 30,
+      "liters": 60,
       "gap_liters": 0,
-      "observed_pct": 66.9
+      "observed_pct": 68.5
+    },
+    {
+      "date": "2026-12-22",
+      "liters": 0,
+      "gap_liters": 0,
+      "observed_pct": 100.0
     }
   ],
   "hourly": [
     {
       "hour": 0,
       "liters": 42,
-      "observed_minutes": 5297,
+      "observed_minutes": 5318,
       "liters_per_observed_hour": 0.47
     },
     {
@@ -901,15 +907,15 @@
     },
     {
       "hour": 22,
-      "liters": 446,
-      "observed_minutes": 5433,
-      "liters_per_observed_hour": 4.93
+      "liters": 455,
+      "observed_minutes": 5439,
+      "liters_per_observed_hour": 5.02
     },
     {
       "hour": 23,
-      "liters": 145,
-      "observed_minutes": 5217,
-      "liters_per_observed_hour": 1.67
+      "liters": 166,
+      "observed_minutes": 5277,
+      "liters_per_observed_hour": 1.89
     }
   ],
   "hourly_by_day": {
@@ -3534,6 +3540,32 @@
       0,
       8,
       12,
+      0,
+      0,
+      9,
+      21
+    ],
+    "2026-12-22": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       0,

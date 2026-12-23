@@ -1,23 +1,23 @@
 {
   "span": {
     "from": "2026-09-13 00:37:04",
-    "to": "2026-12-23 23:24:13",
-    "hours": 2446.8
+    "to": "2026-12-24 00:18:47",
+    "hours": 2447.7
   },
   "coverage": {
-    "observed_minutes": 127186,
-    "gap_minutes": 19621,
+    "observed_minutes": 127134,
+    "gap_minutes": 19728,
     "absence_minutes": 12303,
-    "outage_minutes": 7318,
+    "outage_minutes": 7425,
     "observed_pct": 86.6,
-    "observed_pct_excl_absence": 94.6,
-    "gap_count": 35,
+    "observed_pct_excl_absence": 94.5,
+    "gap_count": 36,
     "absence_count": 2,
-    "outage_count": 33
+    "outage_count": 34
   },
   "volume": {
-    "total_liters": 15903,
-    "observed_liters": 14479,
+    "total_liters": 15873,
+    "observed_liters": 14449,
     "gap_liters": 1424,
     "absence_liters": 1155,
     "outage_liters": 269
@@ -689,16 +689,22 @@
     },
     {
       "date": "2026-12-23",
-      "liters": 165,
+      "liters": 135,
       "gap_liters": 0,
-      "observed_pct": 95.3
+      "observed_pct": 88.0
+    },
+    {
+      "date": "2026-12-24",
+      "liters": 0,
+      "gap_liters": 0,
+      "observed_pct": 100.0
     }
   ],
   "hourly": [
     {
       "hour": 0,
       "liters": 67,
-      "observed_minutes": 5383,
+      "observed_minutes": 5402,
       "liters_per_observed_hour": 0.75
     },
     {
@@ -823,21 +829,21 @@
     },
     {
       "hour": 21,
-      "liters": 1270,
-      "observed_minutes": 5263,
-      "liters_per_observed_hour": 14.48
+      "liters": 1269,
+      "observed_minutes": 5262,
+      "liters_per_observed_hour": 14.47
     },
     {
       "hour": 22,
-      "liters": 486,
-      "observed_minutes": 5463,
-      "liters_per_observed_hour": 5.34
+      "liters": 473,
+      "observed_minutes": 5403,
+      "liters_per_observed_hour": 5.25
     },
     {
       "hour": 23,
-      "liters": 251,
-      "observed_minutes": 5481,
-      "liters_per_observed_hour": 2.75
+      "liters": 235,
+      "observed_minutes": 5471,
+      "liters_per_observed_hour": 2.57
     }
   ],
   "hourly_by_day": {
@@ -3307,9 +3313,35 @@
       10,
       18,
       2,
-      1,
-      13,
-      16
+      0,
+      0,
+      0
+    ],
+    "2026-12-24": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ]
   }
 }

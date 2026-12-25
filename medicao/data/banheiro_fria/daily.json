@@ -678,9 +678,9 @@
     "date": "2026-12-25",
     "session_count": 8,
     "banho_count": 0,
-    "descarga_count": 7,
-    "total_liters": 85,
+    "descarga_count": 6,
+    "total_liters": 95,
     "avg_liters_per_banho": 0.0,
-    "avg_liters_per_descarga": 9.3
+    "avg_liters_per_descarga": 9.2
   }
 ]

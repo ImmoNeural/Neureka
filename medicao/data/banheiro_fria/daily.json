@@ -694,10 +694,10 @@
   },
   {
     "date": "2026-12-27",
-    "session_count": 9,
+    "session_count": 10,
     "banho_count": 0,
-    "descarga_count": 4,
-    "total_liters": 150,
+    "descarga_count": 5,
+    "total_liters": 160,
     "avg_liters_per_banho": 0.0,
     "avg_liters_per_descarga": 10.0
   }

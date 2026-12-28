@@ -1,11 +1,11 @@
 {
   "span": {
     "from": "2026-09-13 00:37:04",
-    "to": "2026-12-28 09:42:31",
-    "hours": 2553.1
+    "to": "2026-12-28 10:04:27",
+    "hours": 2553.5
   },
   "coverage": {
-    "observed_minutes": 133457,
+    "observed_minutes": 133479,
     "gap_minutes": 19728,
     "absence_minutes": 12303,
     "outage_minutes": 7425,
@@ -782,14 +782,14 @@
     {
       "hour": 9,
       "liters": 819,
-      "observed_minutes": 5623,
-      "liters_per_observed_hour": 8.74
+      "observed_minutes": 5641,
+      "liters_per_observed_hour": 8.71
     },
     {
       "hour": 10,
       "liters": 1125,
-      "observed_minutes": 5684,
-      "liters_per_observed_hour": 11.87
+      "observed_minutes": 5688,
+      "liters_per_observed_hour": 11.86
     },
     {
       "hour": 11,

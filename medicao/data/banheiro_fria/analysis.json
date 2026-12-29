@@ -1,11 +1,11 @@
 {
   "span": {
     "from": "2026-09-13 00:37:04",
-    "to": "2026-12-29 23:38:43",
-    "hours": 2591.0
+    "to": "2026-12-30 00:00:37",
+    "hours": 2591.4
   },
   "coverage": {
-    "observed_minutes": 135733,
+    "observed_minutes": 135755,
     "gap_minutes": 19728,
     "absence_minutes": 12303,
     "outage_minutes": 7425,
@@ -728,6 +728,12 @@
       "liters": 110,
       "gap_liters": 0,
       "observed_pct": 100.0
+    },
+    {
+      "date": "2026-12-30",
+      "liters": 0,
+      "gap_liters": 0,
+      "observed_pct": 100.0
     }
   ],
   "hourly": [
@@ -872,8 +878,8 @@
     {
       "hour": 23,
       "liters": 245,
-      "observed_minutes": 5809,
-      "liters_per_observed_hour": 2.53
+      "observed_minutes": 5831,
+      "liters_per_observed_hour": 2.52
     }
   ],
   "hourly_by_day": {
@@ -3501,6 +3507,32 @@
       0,
       18,
       12,
+      0
+    ],
+    "2026-12-30": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       0
     ]
   }

@@ -241,5 +241,14 @@
     "total_liters": 10,
     "avg_liters_per_banho": 0.0,
     "avg_liters_per_descarga": 0.0
+  },
+  {
+    "date": "2026-12-30",
+    "session_count": 1,
+    "banho_count": 1,
+    "descarga_count": 0,
+    "total_liters": 17,
+    "avg_liters_per_banho": 17.0,
+    "avg_liters_per_descarga": 0.0
   }
 ]

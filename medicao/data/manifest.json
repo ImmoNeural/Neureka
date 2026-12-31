@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:54:19.321292+01:00",
+  "generated_at": "2027-01-01T00:14:36.067483+01:00",
   "rooms": [
     {
       "room_key": "banheiro_quente",
@@ -7,14 +7,15 @@
       "temperature": "quente",
       "has_data": true,
       "last_reading": 142.614,
-      "last_reading_at": "2026-12-31 23:43:45",
-      "last_sync": "2026-12-31T23:54:19.321292+01:00",
+      "last_reading_at": "2027-01-01 00:05:19",
+      "last_sync": "2027-01-01T00:14:36.067483+01:00",
       "available_months": [
         "2026-08",
         "2026-09",
         "2026-10",
         "2026-11",
         "2026-12",
+        "2027-01",
         "analysis"
       ]
     },
@@ -24,13 +25,14 @@
       "temperature": "fria",
       "has_data": true,
       "last_reading": 203.135,
-      "last_reading_at": "2026-12-31 23:49:58",
-      "last_sync": "2026-12-31T23:54:19.321292+01:00",
+      "last_reading_at": "2027-01-01 00:11:08",
+      "last_sync": "2027-01-01T00:14:36.067483+01:00",
       "available_months": [
         "2026-09",
         "2026-10",
         "2026-11",
         "2026-12",
+        "2027-01",
         "analysis"
       ]
     },
@@ -41,7 +43,7 @@
       "has_data": true,
       "last_reading": 25.095,
       "last_reading_at": "2026-09-16 16:13:04",
-      "last_sync": "2026-12-31T23:54:19.321292+01:00",
+      "last_sync": "2027-01-01T00:14:36.067483+01:00",
       "available_months": [
         "2026-09",
         "analysis"
@@ -54,7 +56,7 @@
       "has_data": false,
       "last_reading": null,
       "last_reading_at": null,
-      "last_sync": "2026-12-31T23:54:19.321292+01:00",
+      "last_sync": "2027-01-01T00:14:36.067483+01:00",
       "available_months": []
     },
     {
@@ -64,7 +66,7 @@
       "has_data": false,
       "last_reading": null,
       "last_reading_at": null,
-      "last_sync": "2026-12-31T23:54:19.321292+01:00",
+      "last_sync": "2027-01-01T00:14:36.067483+01:00",
       "available_months": []
     }
   ]

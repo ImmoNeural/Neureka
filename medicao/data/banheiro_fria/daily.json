@@ -745,5 +745,14 @@
     "total_liters": 50,
     "avg_liters_per_banho": 0.0,
     "avg_liters_per_descarga": 10.0
+  },
+  {
+    "date": "2027-01-02",
+    "session_count": 1,
+    "banho_count": 0,
+    "descarga_count": 1,
+    "total_liters": 10,
+    "avg_liters_per_banho": 0.0,
+    "avg_liters_per_descarga": 10.0
   }
 ]
